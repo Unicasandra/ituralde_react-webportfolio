@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Reflection</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #064e3b 100%);
+            min-height: 100vh;
+        }
+
+        h2, h3, .nav-logo {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .animate-fade-in { animation: fadeIn 1s ease-out forwards; }
+        .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        
+        .animate-on-load { opacity: 0; }
+
+        .reflection-card {
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .reflection-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <nav class="bg-slate-900/90 shadow-2xl sticky top-0 z-50 border-b border-blue-500/20 animate-fade-in">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
+                   MY PORTFOLIO
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="index.html" class="text-gray-300 hover:text-blue-400 transition-colors">Home</a>
+                    <a href="skills.html" class="text-gray-300 hover:text-blue-400 transition-colors">Skills</a>
+                    <a href="projects.html" class="text-gray-300 hover:text-blue-400 transition-colors">Projects</a>
+                    <a href="reflection.html" class="text-blue-400 font-semibold border-b-2 border-blue-400">Reflection</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen py-20 px-4">
+        <div class="max-w-4xl mx-auto w-full">
+            <h2 class="text-4xl font-bold text-center mb-12 animate-on-load animate-fade-in-up">
+                <span class="inline-block mr-2 text-blue-400">
+                    <i class="fas fa-pen-nib"></i>
+                </span>
+                <span class="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">Reflection</span>
+            </h2>
+    
+            <div class="space-y-6">
+                <div class="reflection-card bg-slate-800/60 backdrop-blur-sm rounded-xl p-8 shadow-2xl border border-blue-500/20 animate-on-load animate-fade-in-up">
+                    <h3 class="text-xl font-bold text-blue-400 mb-3 text-left">1. What are the concepts you’ve learned in our discussion in Full-stack Development and React.js Framework?</h3>
+                    <p class="text-gray-300 leading-relaxed text-left">
+                       I learned that full-stack development means creating both the front-end and the back-end of a system. The front-end is what users see on the screen, while the back-end handles the data and system process. I also learned that React.js is used to create user interfaces using components. Components help organize the design and make the code easier to manage.
+                    </p>
+                </div>
+    
+                <div class="reflection-card bg-slate-800/60 backdrop-blur-sm rounded-xl p-8 shadow-2xl border border-green-500/20 animate-on-load animate-fade-in-up" style="animation-delay: 0.1s;">
+                    <h3 class="text-xl font-bold text-green-400 mb-3 text-left">2. What are the concepts that you still want to learn further?</h3>
+                    <p class="text-gray-300 leading-relaxed text-left">
+                        I still want to learn more about how the front-end connects to the back-end in a system. I also want to understand more about React features like hooks and routing because they help make the system more interactive. Lastly, I want to learn how to publish or deploy a system online so other people can use it. These things will help me become better in building web applications.
+                </div>
+    
+                
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-slate-900 border-t border-blue-500/20 py-10 px-4 mt-12">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="mb-8 text-gray-500 font-medium">© 2026 Ana Ituralde. Crafted with passion.</p>
+            <div class="flex justify-center gap-10">
+                <a href="#" class="text-blue-400 hover:text-white transition-all flex flex-col items-center gap-2 group">
+                    <i class="fab fa-github text-3xl group-hover:scale-125 transition-transform"></i>
+                    <span class="text-xs font-semibold uppercase tracking-widest">GitHub</span>
+                </a>
+                <a href="#" class="text-blue-400 hover:text-white transition-all flex flex-col items-center gap-2 group">
+                    <i class="fab fa-linkedin text-3xl group-hover:scale-125 transition-transform"></i>
+                    <span class="text-xs font-semibold uppercase tracking-widest">LinkedIn</span>
+                </a>
+                <a href="mailto:ana@example.com" class="text-blue-400 hover:text-white transition-all flex flex-col items-center gap-2 group">
+                    <i class="fas fa-envelope text-3xl group-hover:scale-125 transition-transform"></i>
+                    <span class="text-xs font-semibold uppercase tracking-widest">Email</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('load', function() {
+            document.querySelectorAll('.animate-on-load').forEach(el => el.style.opacity = '1');
+        });
+    </script>
+</body>
+</html>
